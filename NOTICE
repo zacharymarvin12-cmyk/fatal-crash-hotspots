@@ -17,9 +17,21 @@ Neither licence covers third-party material, which keeps its own terms.
 
 2. NHTSA Fatality Analysis Reporting System (FARS), national CSV files for
    2016–2024: https://static.nhtsa.gov/nhtsa/downloads/FARS/{YEAR}/National/FARS{YEAR}NationalCSV.zip
-   NOT redistributed: no NHTSA licence statement could be verified (the NHTSA
-   policy and FARS pages refused the lab's fetch, 24 November 2026).
-   scripts/fetch_data.sh downloads the nine files and checks their sha256.
+   Terms (checked 7 December 2026, America/New_York, read-only fetches):
+   - The federal data catalogue record for "Fatality Analysis Reporting
+     System (FARS) - FTP Raw Data" (publisher: National Highway Traffic
+     Safety Administration) gives the licence as the U.S. public domain label,
+     http://www.usa.gov/publicdomain/label/1.0/ ; record:
+     https://catalog.data.gov/harvest_record/0ea74d41-264a-403e-a3be-f735b51b3440/raw
+   - NHTSA Terms of Use, https://www.nhtsa.gov/about-nhtsa/terms-use :
+     "Information presented on this web site is considered public information
+     and may be distributed or copied."
+   FARS data are therefore U.S. Government public-domain data and may be
+   redistributed. Source credit: U.S. Department of Transportation, National
+   Highway Traffic Safety Administration, Fatality Analysis Reporting System.
+   The nine zips (about 275 MB) are still NOT shipped, only to keep the
+   repository small; scripts/fetch_data.sh downloads them and checks each
+   sha256 (listed in repro-bundle/RESTORED_DATA.tsv).
 
 3. U.S. Census Bureau, 2022 cartographic boundary file, counties, 1:500,000
    (cb_2022_us_county_500k.zip). Source: U.S. Census Bureau.

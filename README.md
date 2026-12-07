@@ -2,14 +2,14 @@
 
 Research note, 18 November 2026 (America/New_York), with a later addendum (§8) on an HPMS traffic-volume baseline.
 
-This package is a **local release candidate**. Copyright and authorship: Zachary Marvin. The public repository URL is not set yet (TODO: GitHub URL, to be filled in at push time). This copy has not been pushed and nothing has been posted from this machine.
+Public release. Copyright and authorship: Zachary Marvin. The public repository is [https://github.com/zacharymarvin12-cmyk/fatal-crash-hotspots](https://github.com/zacharymarvin12-cmyk/fatal-crash-hotspots).
 
 ## Licences
 
 - **Code** (analysis, tests and reproduction scripts): MIT. See `LICENSE`.
 - **Paper text** (`paper/note.md`, `paper/note.tex`, `paper/note.pdf`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See `LICENSE-paper`.
 - **Copyright holder and author:** Zachary Marvin.
-- **Data:** road features are OpenStreetMap data, © OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright). The OSM extracts and the NHTSA FARS files are **not redistributed**: `scripts/fetch_data.sh` downloads them and checks each sha256. The Census county boundary file is shipped (source: U.S. Census Bureau). Details are in `NOTICE`.
+- **Data:** road features are OpenStreetMap data, © OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright). The OSM extracts are **not redistributed** here. The NHTSA FARS files are U.S. Government public-domain data (terms checked 7 December 2026, see `NOTICE`) but are not shipped, to keep the repository small (about 275 MB). `scripts/fetch_data.sh` downloads both and checks each sha256. The Census county boundary file is shipped (source: U.S. Census Bureau). Details are in `NOTICE`.
 
 ## Headline result
 
@@ -24,7 +24,7 @@ The outcome is FARS fatal crashes only, not killed-or-seriously-injured counts. 
 | Path | Role |
 |---|---|
 | `paper/note.pdf`, `paper/note.tex`, `paper/note.md`, `paper/references.bib`, `paper/figures/` | Public note: a licence-cleaned rebuild of the reviewed note (11 pages). |
-| `paper/RELEASE_EDITS.diff` | Every change from the reviewed note: author, licence line, and "internal / not for circulation / licence TBD" text. No number changed. |
+| `paper/RELEASE_EDITS.diff` | Every change from the reviewed note: author, licence line, "internal / not for circulation / licence TBD" text, and lab-machine paths replaced by repo-relative paths. No number changed. |
 | `paper/build.sh` | PDF rebuild with tectonic from your `PATH`. |
 | `ERRATA.md` | Post-freeze errata and status notes (none changes a number). |
 | `repro-bundle/` | The frozen, reviewed reproduction bundle: code, hash registers, pre-registration, frozen outputs, tests, county-boundary sensitivity study, independent number check. |
@@ -60,7 +60,9 @@ Two offline builds of the shipped sources were byte-identical (sha256 in `MANIFE
 
 ## Historical labels inside repro-bundle/
 
-`repro-bundle/` is kept byte-identical apart from the manifest gate in `run_all.sh` (see `scripts/run_all.sh.diff`), so its hash gates still pass. Those files are not the public paper. Their old "internal only", "licence TBD" and "do not publish" wording is historical and is superseded by this package's `LICENSE`, `LICENSE-paper` and `NOTICE`. They also contain the lab's internal role names (for example "Critic" for the reviewing agent and "Engineer"/"Analyst" for the agents that built and checked the bundle; the work was done by AI agents) and `/workspace/lab` path literals, which `repro-bundle/repro/run_frozen.py` and `repro-bundle/tools/pathshim` rewrite in memory at run time.
+`repro-bundle/` is kept byte-identical apart from the manifest gate in `run_all.sh` (see `scripts/run_all.sh.diff`), so its hash gates still pass. Those files are not the public paper. Their old "internal only", "licence TBD" and "do not publish" wording is historical and is superseded by this package's `LICENSE`, `LICENSE-paper` and `NOTICE`. They also contain the lab's internal role labels for its AI agents (an independent reviewer, and the lab agents that built and checked the bundle; the work was done by AI agents) and absolute lab-machine path literals, which `repro-bundle/repro/run_frozen.py` and `repro-bundle/tools/pathshim` rewrite in memory at run time.
+
+**Provenance note.** Internal lab identifiers remain in the frozen record under `repro-bundle/` for hash integrity: internal agent role labels and absolute lab-machine paths. No internal agent ids or storage ids were found there, and none appear in any file outside `repro-bundle/`. (The three UUIDs in `repro-bundle/depth/county_boundary_sensitivity/data/tiger_meta/*.iso.xml` are the U.S. Census Bureau's own public metadata identifiers, not lab identifiers.)
 
 ## Limitations
 
