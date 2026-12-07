@@ -1,0 +1,17 @@
+=== POWER SCREEN: secondary C-H ===
+source: given   scale: additive   seed: 20261116
+SE = 0.00936
+MDE (2.8×SE) = 0.02621
+CI half-width (1.96×SE) = 0.01835
+checks:
+  [PASS] threshold -0.03: stat=0.02621 vs line=0.03  factor=0.87
+  [PASS] threshold 0.03: stat=0.02621 vs line=0.03  factor=0.87
+  [PASS] margin 0.03 (MDE): stat=0.02621 vs line=0.03  factor=0.87
+  [PASS] margin 0.03 (INCONCLUSIVE half-width): stat=0.01835 vs line=0.03  factor=0.61
+operating characteristics (Wald simulation):
+  P(CONFIRMED|true=-0.03)=0.487  P(PIVOT|true=-0.03)=0.490  P(INCONCLUSIVE|true=-0.03)=0.023
+  P(INCONCLUSIVE|true=0.0)=0.789  P(PIVOT|true=0.0)=0.210  P(CONFIRMED|true=0.0)=0.000  P(KILL|true=0.0)=0.000
+  P(PIVOT|true=0.03)=0.462  P(KILL|true=0.03)=0.513  P(INCONCLUSIVE|true=0.03)=0.025
+VERDICT: PASS
+reason: MDE meets every line and the CI half-width fits inside any margin.
+=== END POWER SCREEN ===

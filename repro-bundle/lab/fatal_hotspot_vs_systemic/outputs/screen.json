@@ -1,0 +1,31 @@
+{
+ "n_cells": 352387,
+ "n_counties": 290,
+ "cells_by_state": {
+  "AL": 102377,
+  "MS": 92820,
+  "TN": 89808,
+  "SC": 67382
+ },
+ "fars_bad_coords_2016_2022_US": 1082,
+ "events_info_total": 17196,
+ "events_pseudotest_total": 7663,
+ "se_SH_q0.01": 0.01648,
+ "se_CH_q0.01": 0.01269,
+ "se_CS_q0.01": 0.00478,
+ "se_SR_q0.01": 0.00871,
+ "overlap_SH_q0.01": 0.337,
+ "se_SH_q0.05": 0.00961,
+ "se_CH_q0.05": 0.00936,
+ "se_CS_q0.05": 0.00225,
+ "se_SR_q0.05": 0.0098,
+ "overlap_SH_q0.05": 0.407,
+ "se_SH_q0.1": 0.00924,
+ "se_CH_q0.1": 0.00915,
+ "se_CS_q0.1": 0.00213,
+ "se_SR_q0.1": 0.00827,
+ "overlap_SH_q0.1": 0.445,
+ "county_weights_file": "outputs/screen_county_weights.csv",
+ "cpu_s": 6.2,
+ "wall_s": 5.1
+}

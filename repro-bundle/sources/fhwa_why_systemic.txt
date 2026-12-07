@@ -1,0 +1,21 @@
+Source: https://highways.dot.gov/safety/data-analysis-tools/systemic/why-systemic-approach
+Title: Why the Systemic Approach? | FHWA
+Page last updated: Wednesday, February 18, 2026
+Opened: 18 November 2026 (WebFetch; curl returned Akamai HTTP 403). Re-opened 23 November 2026, 23 November 2026, 7:08 AM ET (WebFetch; curl again HTTP 403).
+This file is a saved excerpt of the opened page, including the 197,941 fatality count. It replaces an earlier excerpt that had only the “severe crashes tend not to cluster” quotation and omitted the count.
+
+Verbatim from the opened page:
+
+A total of 197,941 people lost their lives in crashes on public roads in the U.S. between 2018 and 2022.
+
+That figure is a five-year national fatality *count* of people killed in crashes on U.S. public roads in 2018–2022. It is not a rate, and it is not a figure for Alabama, Mississippi, South Carolina, or Tennessee alone.
+
+“While severe crashes tend not to cluster over time and occur at seemingly random locations over time (see Figure 2), the factors associated with severe crashes are strikingly consistent. As such, the systemic approach to safety prioritizes safety improvements at locations where those risk factors are present, rather than where crashes have occurred historically.”
+
+“… the Guide recommends that agencies use a combined approach to comprehensive safety management, employing all three strategies to reduce fatalities and serious injuries.”
+
+Last updated: Wednesday, February 18, 2026
+U.S. DEPARTMENT OF TRANSPORTATION
+Federal Highway Administration
+1200 NEW JERSEY AVENUE, SE
+WASHINGTON, DC 20590

@@ -1,0 +1,21 @@
+HTTP/2 200 
+date: Tue, 24 Nov 2026 16:14:02 GMT
+content-type: application/zip
+content-length: 83324165
+content-security-policy: default-src 'self' 'unsafe-inline' 'unsafe-eval' census.gov *.census.gov http://www.census.gov assets.adobedtm.com www.googletagmanager.com https://dpm.demdex.net https://cm.everesttech.net https://uscensusbureau.demdex.net dap.digitalgov.gov www.google-analytics.com https://static.cloudflareinsights.com; frame-ancestors 'self';
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+cache-control: public, max-age=14400
+referrer-policy: strict-origin-when-cross-origin
+last-modified: Mon, 31 Oct 2022 23:41:49 GMT
+accept-ranges: bytes
+vary: Accept-Encoding
+x-xss-protection: 1; mode=block
+set-cookie: __cf_bm=jwsAz3zvobmgWUOore__2jpm2P_flonQamFaP3.5xcM-1795536842.6384935-1.0.1.1-DPBH3ZQmKK3e3eAQprgGb8R.O52jYkyQvKutN6F4r.unOdF.zXvZY0lUA3OP_99z0Y1KzxIOE8KYtPvJQHqvmKpB5wszI8WNGiOIA2QM00Z4NopqWOVDRGvCyV2WQwEV; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=www2.census.gov; Expires=Tue, 24 Nov 2026 16:44:02 GMT
+strict-transport-security: max-age=31536000
+age: 267609
+expires: Tue, 24 Nov 2026 20:14:02 GMT
+cf-cache-status: HIT
+server: cloudflare
+cf-ray: a5f9b45269837ad9-SJC
+

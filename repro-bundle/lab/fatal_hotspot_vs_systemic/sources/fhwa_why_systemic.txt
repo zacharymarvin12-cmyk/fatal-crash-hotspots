@@ -1,0 +1,3 @@
+Source: https://highways.dot.gov/safety/data-analysis-tools/systemic/why-systemic-approach (opened via WebFetch 2026-11-18 ~8:12 AM ET; curl gets Akamai "Access Denied"). Page "Last updated: Wednesday, February 18, 2026". Verbatim excerpt:
+"While severe crashes tend not to cluster over time and occur at seemingly random locations over time (see Figure 2), the factors associated with severe crashes are strikingly consistent. As such, the systemic approach to safety prioritizes safety improvements at locations where those risk factors are present, rather than where crashes have occurred historically."
+"... the Guide recommends that agencies use a combined approach to comprehensive safety management, employing all three strategies"

@@ -1,0 +1,50 @@
+--- repro-bundle/note.md
++++ paper/note.md
+@@ -3 +3 @@
+-**Autonomous Research Lab**  
++**Zachary Marvin**  
+@@ -5 +5,2 @@
+-**INTERNAL ONLY · Formal call: GO (ROBUST) · Not for circulation**
++**Formal call: GO (ROBUST)**  
++**Code: MIT. Paper: CC BY 4.0.** Copyright © 2026 Zachary Marvin.
+@@ -9 +10 @@
+-This internal note records a pre-registered, out-of-time comparison of an OpenStreetMap (OSM) systemic ranking with a fatal-crash-history hotspot map in Alabama, Mississippi, South Carolina and Tennessee. The formal call on the primary contrast is **GO (ROBUST)**. The headline is:
++This note records a pre-registered, out-of-time comparison of an OpenStreetMap (OSM) systemic ranking with a fatal-crash-history hotspot map in Alabama, Mississippi, South Carolina and Tennessee. The formal call on the primary contrast is **GO (ROBUST)**. The headline is:
+@@ -13 +14 @@
+-The outcome is Fatality Analysis Reporting System (FARS) fatal crashes only, not killed-or-seriously-injured (KSI) counts. Two post-hoc checks are disclosed as post-hoc below. One of them, a class-only model, matched the full OSM model, so the gain is attributed to road-class mix, a likely traffic-volume proxy (LOW confidence: the parent analysis had no volume baseline). A provisional addendum reports a later, pre-registered comparison with an HPMS 2022 volume map in Georgia (EQUIVALENT, ROBUST). The 2017 *Accident Analysis & Prevention* paper listed in the sources is used for metadata only. $0 was spent. Nothing here is for circulation.
++The outcome is Fatality Analysis Reporting System (FARS) fatal crashes only, not killed-or-seriously-injured (KSI) counts. Two post-hoc checks are disclosed as post-hoc below. One of them, a class-only model, matched the full OSM model, so the gain is attributed to road-class mix, a likely traffic-volume proxy (LOW confidence: the parent analysis had no volume baseline). A provisional addendum reports a later, pre-registered comparison with an HPMS 2022 volume map in Georgia (EQUIVALENT, ROBUST). The 2017 *Accident Analysis & Prevention* paper listed in the sources is used for metadata only. $0 was spent.
+@@ -113 +114 @@
+-Code, the hashed pre-registration, data hashes, and outputs live in `/workspace/lab/` (`fatal_hotspot_vs_systemic/`). The authority for every result number is `outputs/results.json`. The pre-registration is `PREREG.md`, sha256 `e7670e177c2bf6938fee142a9f1b8bac89c9060ede665232bd82edbed9ee498b`. `PREREG.sha256` also pins `CODE_HASHES.txt` and `DATA_HASHES.tsv`. Amendments logged after the run are wording revisions to `RESULTS.md` only; the pre-registration, code and outputs are unchanged. The registered command was `OMP_NUM_THREADS=1 .venv/bin/python run.py --run`, and used 48.4 CPU-s (wall 48.1 s). Bootstrap seed 20261116, B = 2000, 290 counties. Software declared in the pre-registration: Python in `.venv`, numpy 2.5.5, pandas 3.1.1, scikit-learn 1.9.1, osmium 4.3.2, pyproj 3.8.0, shapely 2.2.0, pyshp 3.1.9. Tests: 8 passed. FARS national CSVs, Geofabrik OSM extracts, and Census county boundaries are public downloads with hashes in `DATA_HASHES.tsv`. Road features used here are OpenStreetMap data: © OpenStreetMap contributors, ODbL. The provisional addendum (Section 8) uses `/workspace/lab/` (`fatal_hotspot_vs_systemic_vmt/`). Its number authority is that project's `outputs/results.json`. The hashed pre-registration is sha256 `c514f689d0b451800b52ce38f1af280a48caad3c78069d097cbac764ac82499f`. Amendments after that run are wording revisions to `RESULTS.md` only. The registered addendum run used 52.5 CPU-s (wall 51.5 s). This note is internal only. The code licence is TBD (pending user approval). It does not redistribute source files. No paid service, domain, or card-required trial was used. $0 was spent. Publishing, sharing, or outside contact requires approval.
++Code, the hashed pre-registration, data hashes, and outputs live in `/workspace/lab/` (`fatal_hotspot_vs_systemic/`). The authority for every result number is `outputs/results.json`. The pre-registration is `PREREG.md`, sha256 `e7670e177c2bf6938fee142a9f1b8bac89c9060ede665232bd82edbed9ee498b`. `PREREG.sha256` also pins `CODE_HASHES.txt` and `DATA_HASHES.tsv`. Amendments logged after the run are wording revisions to `RESULTS.md` only; the pre-registration, code and outputs are unchanged. The registered command was `OMP_NUM_THREADS=1 .venv/bin/python run.py --run`, and used 48.4 CPU-s (wall 48.1 s). Bootstrap seed 20261116, B = 2000, 290 counties. Software declared in the pre-registration: Python in `.venv`, numpy 2.5.5, pandas 3.1.1, scikit-learn 1.9.1, osmium 4.3.2, pyproj 3.8.0, shapely 2.2.0, pyshp 3.1.9. Tests: 8 passed. FARS national CSVs, Geofabrik OSM extracts, and Census county boundaries are public downloads with hashes in `DATA_HASHES.tsv`. Road features used here are OpenStreetMap data: © OpenStreetMap contributors, ODbL. The provisional addendum (Section 8) uses `/workspace/lab/` (`fatal_hotspot_vs_systemic_vmt/`). Its number authority is that project's `outputs/results.json`. The hashed pre-registration is sha256 `c514f689d0b451800b52ce38f1af280a48caad3c78069d097cbac764ac82499f`. Amendments after that run are wording revisions to `RESULTS.md` only. The registered addendum run used 52.5 CPU-s (wall 51.5 s). Code: MIT. Paper: CC BY 4.0. Copyright © 2026 Zachary Marvin. It does not redistribute source files. No paid service, domain, or card-required trial was used. $0 was spent.
+--- repro-bundle/note.tex
++++ paper/note.tex
+@@ -3 +3 @@
+-% fatal_hotspot_vs_systemic internal note. INTERNAL ONLY. Free engines (tectonic). $0.
++% fatal_hotspot_vs_systemic note. Code: MIT. Paper: CC BY 4.0. Copyright (c) 2026 Zachary Marvin. Free engines (tectonic). $0.
+@@ -32,2 +32,2 @@
+-  pdfauthor={Autonomous Research Lab},
+-  pdfkeywords={INTERNAL ONLY, GO, ROBUST}
++  pdfauthor={Zachary Marvin},
++  pdfkeywords={GO, ROBUST}
+@@ -39 +39 @@
+-\author{Autonomous Research Lab}
++\author{Zachary Marvin}
+@@ -41 +41,2 @@
+-\large INTERNAL ONLY \textperiodcentered\ Formal call: GO (ROBUST) \textperiodcentered\ Not for circulation}
++\large Formal call: GO (ROBUST)\\
++\normalsize\textbf{Code: MIT. Paper: CC BY 4.0.} Copyright \textcopyright{} 2026 Zachary Marvin}
+@@ -47 +48 @@
+-This internal note records a pre-registered, out-of-time comparison of an
++This note records a pre-registered, out-of-time comparison of an
+@@ -66 +67 @@
+-is used for metadata only. \$0 was spent. Nothing here is for circulation.
++is used for metadata only. \$0 was spent.
+@@ -624,2 +625,2 @@
+-only. The registered addendum run used 52.5 CPU-s (wall 51.5\,s). This note is
+-internal only. The code licence is TBD (pending user approval).
++only. The registered addendum run used 52.5 CPU-s (wall 51.5\,s). Code: MIT.
++Paper: CC BY 4.0. Copyright \textcopyright{} 2026 Zachary Marvin.
+@@ -627,2 +628 @@
+-domain, or card-required trial was used. \$0 was spent. Publishing,
+-sharing, or outside contact requires approval.
++domain, or card-required trial was used. \$0 was spent.

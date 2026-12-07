@@ -1,0 +1,2 @@
+frozen_sha256	release_sha256	path	reason
+69790314dd71dfb4fc3bfd096fc1e84e90f8902d94f83e0271811bc1d3fc1653	84aa2df88ad978eb130b98f015378326e9c027d5dd636d846a1a93119929e6d0	run_all.sh	manifest gate reads MANIFEST.release.sha256 (diff: scripts/run_all.sh.diff)

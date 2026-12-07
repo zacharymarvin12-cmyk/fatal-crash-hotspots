@@ -1,0 +1,41 @@
+NOTICE — third-party data in the fatal_hotspot_vs_systemic paper bundle
+
+Internal only. This file lists third-party data used by the note, and records credit or terms only as they already appear in project source files (PREREG.md, DATA_HASHES.tsv, DATA_SOURCES.tsv, the note, and the bundle README). No DATA_LICENSES* file was found. Our own code licence is TBD (pending user approval). This file does not choose or apply a release licence for our code.
+
+Written 23 November 2026, 2:07 PM ET (America/New_York).
+
+1. OpenStreetMap road geometry (analysis input)
+   Files: lab/fatal_hotspot_vs_systemic/data/osm/{alabama,mississippi,south-carolina,tennessee}-230101.osm.pbf
+          (Geofabrik dated extracts, OSM as of 2023-01-01); derived table data/cells_osm230101.pkl.
+   Upstream (DATA_SOURCES.tsv / DATA_HASHES.tsv / PREREG.md):
+     https://download.geofabrik.de/north-america/us/{state}-230101.osm.pbf
+   Credit as stated in the note (§3 Data and the reproducibility statement):
+     © OpenStreetMap contributors, ODbL.
+   Link (added in the note §3, this bundle README, and here):
+     https://www.openstreetmap.org/copyright
+   Official ODbL text: https://opendatacommons.org/licenses/odbl/
+   Flag: the note credits “ODbL” without a version number. The bundle README already said “ODbL 1.0” and mentioned share-alike; that wording is not in PREREG.md, DATA_HASHES.tsv, or the note body, so it is not treated here as a verified licence quote from those files.
+
+2. Fatality Analysis Reporting System (FARS) — crash data (analysis input)
+   Files: lab/fatal_hotspot_vs_systemic/data/fars/FARS2016…2024NationalCSV.zip (9 year files).
+   Upstream (PREREG.md, DATA_HASHES.tsv, DATA_SOURCES.tsv):
+     https://static.nhtsa.gov/nhtsa/downloads/FARS/{Y}/National/FARS{Y}NationalCSV.zip
+   Terms as stated in those source files: none. The files are described as FARS national CSVs / public downloads.
+   terms: no NHTSA licence statement found; the NHTSA website-policies and FARS pages returned 403 Access Denied to our fetch (terms_check_raw/, 24 Nov 2026). Not verified. See TERMS_CHECK.md §1.
+   Flag: the bundle README previously called this “US federal government work, public domain”. That phrase was not found in PREREG.md, DATA_HASHES.tsv, DATA_SOURCES.tsv, or the note, so it is not repeated here as a verified term.
+
+3. U.S. Census county boundaries (analysis input)
+   File: lab/fatal_hotspot_vs_systemic/data/census/cb_2022_us_county_500k.zip
+   Upstream (PREREG.md, DATA_HASHES.tsv, DATA_SOURCES.tsv):
+     https://www2.census.gov/geo/tiger/GENZ2022/shp/cb_2022_us_county_500k.zip
+   Described in PREREG.md / DATA_HASHES.tsv / DATA_SOURCES.tsv as the 2022 Census cartographic boundary 1:500k file / a public download.
+   terms: Use Constraints from the enclosed `cb_2022_us_county_500k.shp.iso.xml` (verified 24 Nov 2026 against the on-disk zip, sha256 `4a2c23c5486916115137fed7e84a32a4dcfeae453d02840d3e3f1fd8efc3ba58`, byte-identical to `terms_check_raw/r2/cb_county_500k.raw`): "Access_Constraints: None". "Use Constraints: The intended display scale for this file is 1:500,000. This file should not be displayed at scales larger than 1:500,000. These products are free to use in a product or publication, however acknowledgement must be given to the U.S. Census Bureau as the source. The boundary information is for visual display at appropriate small scales only. Cartographic boundary files should not be used for geographic analysis including area or perimeter calculation. Files should not be used for geocoding addresses. Files should not be used for determining precise geographic area relationships."
+   Flag: Census Data API terms (endorsement disclaimer) apply to API use, not to this file download. The use constraint above is quoted from the file metadata; this staged NOTICE does not judge the methods question of county assignment. The bundle README’s earlier “public domain” wording was not found in PREREG.md, DATA_HASHES.tsv, DATA_SOURCES.tsv, or the note, so it is not repeated as a verified term.
+
+4. Highway Performance Monitoring System (HPMS) 2022 AADT — addendum only
+   Used by the companion project fatal_hotspot_vs_systemic_vmt (note §8), not shipped in this bundle’s data tree.
+   Upstream as stated in that project’s PREREG.md:
+     https://geo.dot.gov/server/rest/services/Hosted/HPMS_FULL_{AL,MS,SC,TN,GA}_2022/FeatureServer/0
+   terms: service metadata carries no copyright text; FHWA site disclaimer states "Information presented on this web site is considered public information and may be distributed or copied." (https://www.fhwa.dot.gov/disclaim.cfm, opened 24 Nov 2026). Site-wide, not dataset-specific. See TERMS_CHECK.md §3.
+
+Code in this bundle: licence TBD (pending user approval).

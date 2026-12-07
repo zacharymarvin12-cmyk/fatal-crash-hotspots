@@ -1,0 +1,2 @@
+url	path	bytes	sha256	download_start	download_end	curl_rc
+https://www2.census.gov/geo/tiger/TIGER2022/COUNTY/tl_2022_us_county.zip	data/tl_2022_us_county.zip	83324165	a48c6e018d80e5557720971831a37120450f02c6d934687ccb3c26314ae8bda6	2026-11-24 11:14:02 EST	2026-11-24 11:14:03 EST	0

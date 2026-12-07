@@ -1,0 +1,2 @@
+# county_boundary_sensitivity (depth, fatal_hotspot_vs_systemic)
+Rerun everything with one command, `./run_sensitivity.sh > logs/run_$(date +%Y%m%d_%H%M).log 2>&1`, using the project `.venv`, on one core at nice 19 (about 2 min). It reproduces the registered run with cb_2022 500k (exit 1 if not identical), then reruns with TIGER/Line 2022, diffs county assignment, writes `outputs/compare/headline_table.md`, and runs `tests/` (2 tests). Results and verdict: `SENSITIVITY.md`. Nothing outside this folder is written.

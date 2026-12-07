@@ -1,0 +1,4 @@
+# AMENDMENTS (append-only, timestamped ET)
+- 2026-11-18 8:47 AM ET — results-wording revision (RESULTS.md only, per REVIEW_RESULT.md fixes 1–5): Critic's safe line used verbatim as the headline; 'beyond exposure' claim replaced with road-class wording (LOW); Critic's post-hoc checks added and labelled; off-Interstate numbers moved into the safe-line paragraph; AAP 2017 marked metadata-only; release note added. PREREG, code and outputs unchanged.
+- 2026-11-18 13:47 UTC: RESULTS.md line 10 wording nit per Critic fix-check (off-Interstate: only S−R below margin). No numbers changed.
+- 2026-11-18 3:04 PM ET: RESULTS.md line 10 H−R upper CI 0.7→0.6 to match outputs/results.json (0.00647); line 2 stale 'AMENDMENTS.md empty' replaced. All other RESULTS CIs checked against results.json: match (line 39 post-hoc CI is Critic's, from REVIEW_RESULT.md).

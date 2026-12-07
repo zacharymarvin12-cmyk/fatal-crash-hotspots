@@ -1,0 +1,9 @@
+--- frozen/run_all.sh
++++ repro-bundle/run_all.sh
+@@ -33,4 +33,4 @@
+ export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
+-(cd "$B" && sha256sum --quiet -c MANIFEST.sha256) || { echo "!!! bundle MANIFEST.sha256 mismatch (shipped code/data/outputs changed). ABORTING." >&2; exit 2; }
+-echo "== bundle MANIFEST.sha256 OK (code, data, frozen outputs)"; echo "== out-dir: $OUT"
++(cd "$B" && sha256sum --quiet -c MANIFEST.release.sha256) || { echo "!!! bundle MANIFEST.release.sha256 mismatch (shipped code/data/outputs changed). ABORTING." >&2; exit 2; }
++echo "== bundle MANIFEST.release.sha256 OK (code, data, frozen outputs)"; echo "== out-dir: $OUT"
+ cd "$P"; T0=$(date +%s); RC=0

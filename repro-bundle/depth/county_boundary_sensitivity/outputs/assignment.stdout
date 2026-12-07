@@ -1,0 +1,67 @@
+{
+ "candidate_cells_km_total_ge_0.1": 357722,
+ "universe_cells_cb500k": 352387,
+ "universe_cells_tiger": 352642,
+ "cells": {
+  "same": 352261,
+  "county_changed": 106,
+  "dropped_by_tiger": 20,
+  "added_by_tiger": 275,
+  "outside_both": 5060
+ },
+ "fars_2023_24_in_universe_cb500k": 7321,
+ "fars_2023_24_in_universe_tiger": 7324,
+ "fars_2023_24": {
+  "same": 7321,
+  "county_changed": 0,
+  "dropped_by_tiger": 0,
+  "added_by_tiger": 3
+ },
+ "state_changed_cells": 7,
+ "share_cells_county_changed_of_cb_universe": 0.0003008056483354948,
+ "share_fars_county_changed_of_cb_universe": 0.0,
+ "share_cells_any_change_of_cb_universe": 0.0011379534432314473,
+ "share_fars_any_change_of_cb_universe": 0.00040978008468788414,
+ "by_state": {
+  "AL": {
+   "cells_cb_universe": 102377,
+   "cells_county_changed": 40,
+   "cells_dropped_by_tiger": 2,
+   "cells_added_by_tiger": 89,
+   "fars_cb_universe": 1785,
+   "fars_county_changed": 0,
+   "fars_dropped_by_tiger": 0,
+   "fars_added_by_tiger": 1
+  },
+  "MS": {
+   "cells_cb_universe": 92820,
+   "cells_county_changed": 27,
+   "cells_dropped_by_tiger": 3,
+   "cells_added_by_tiger": 76,
+   "fars_cb_universe": 1305,
+   "fars_county_changed": 0,
+   "fars_dropped_by_tiger": 0,
+   "fars_added_by_tiger": 2
+  },
+  "SC": {
+   "cells_cb_universe": 67382,
+   "cells_county_changed": 18,
+   "cells_dropped_by_tiger": 8,
+   "cells_added_by_tiger": 108,
+   "fars_cb_universe": 1919,
+   "fars_county_changed": 0,
+   "fars_dropped_by_tiger": 0,
+   "fars_added_by_tiger": 0
+  },
+  "TN": {
+   "cells_cb_universe": 89808,
+   "cells_county_changed": 21,
+   "cells_dropped_by_tiger": 7,
+   "cells_added_by_tiger": 2,
+   "fars_cb_universe": 2312,
+   "fars_county_changed": 0,
+   "fars_dropped_by_tiger": 0,
+   "fars_added_by_tiger": 0
+  }
+ }
+}

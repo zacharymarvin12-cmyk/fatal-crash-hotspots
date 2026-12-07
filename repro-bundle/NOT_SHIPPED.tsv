@@ -1,0 +1,4 @@
+sha256	bytes	path	reason	source
+3deaeed67e341358d55c6aad9b190a11c64669b91f49740dcaa82c5517209322	3185305	lab/fatal_hotspot_vs_systemic/sources/alameda_hin_psn.pdf	third-party document (Alameda County); cited, not redistributed	cited in the note (references.bib)
+e5d92cadd139cd0b0c7730515ef410eb2f22d31049acbd0193ec3d8a3a2b61a5	84210	lab/fatal_hotspot_vs_systemic/sources/mdpi_su16041537.txt	text extract of a third-party journal article; cited, not redistributed	https://doi.org/10.3390/su16041537
+1b7ed3eb50520e1b928aa47262037dd352c7b2ea8669e0e1a30c74187d427c5d	5418047	lab/fatal_hotspot_vs_systemic/sources/sf_hin_2022.pdf	third-party document (City and County of San Francisco); cited, not redistributed	cited in the note (references.bib)

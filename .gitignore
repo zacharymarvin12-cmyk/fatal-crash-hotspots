@@ -1,0 +1,24 @@
+# Virtual environments
+.venv/
+venv/
+# Python bytecode and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+# Local reproduction scratch (not shipped results)
+.repro-work/
+repro-bundle/out_rerun/
+# Upstream data restored by scripts/fetch_data.sh / scripts/rebuild_cells.sh (not redistributed; see NOTICE)
+repro-bundle/lab/fatal_hotspot_vs_systemic/data/fars/*.zip
+repro-bundle/lab/fatal_hotspot_vs_systemic/data/osm/*.osm.pbf
+repro-bundle/lab/fatal_hotspot_vs_systemic/data/cells_osm230101.pkl
+*.part
+# TeX intermediates (the shipped paper/note.pdf is kept)
+paper/*.aux
+paper/*.log
+paper/*.bbl
+paper/*.blg
+paper/*.out
+paper/*.xdv
+.DS_Store

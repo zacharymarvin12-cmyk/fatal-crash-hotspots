@@ -1,0 +1,57 @@
+NOTICE — third-party data and attributions
+
+Package code is MIT and the paper text is CC BY 4.0, both
+Copyright © 2026 Zachary Marvin (see LICENSE and LICENSE-paper).
+Neither licence covers third-party material, which keeps its own terms.
+
+1. OpenStreetMap road data. © OpenStreetMap contributors, ODbL.
+   https://www.openstreetmap.org/copyright
+   ODbL text: https://opendatacommons.org/licenses/odbl/
+   The analysis reads four Geofabrik dated extracts (OSM as of 2023-01-01):
+   https://download.geofabrik.de/north-america/us/{alabama,mississippi,south-carolina,tennessee}-230101.osm.pbf
+   NOT redistributed. scripts/fetch_data.sh downloads them and checks their
+   sha256. The 1 km cell table derived from them (cells_osm230101.pkl) is also
+   not shipped; scripts/rebuild_cells.sh rebuilds it byte-identically from
+   the extracts. The paper's figures and tables report aggregate results
+   computed from OSM data; they carry the credit above.
+
+2. NHTSA Fatality Analysis Reporting System (FARS), national CSV files for
+   2016–2024: https://static.nhtsa.gov/nhtsa/downloads/FARS/{YEAR}/National/FARS{YEAR}NationalCSV.zip
+   NOT redistributed: no NHTSA licence statement could be verified (the NHTSA
+   policy and FARS pages refused the lab's fetch, 24 November 2026).
+   scripts/fetch_data.sh downloads the nine files and checks their sha256.
+
+3. U.S. Census Bureau, 2022 cartographic boundary file, counties, 1:500,000
+   (cb_2022_us_county_500k.zip). Source: U.S. Census Bureau.
+   https://www2.census.gov/geo/tiger/GENZ2022/shp/cb_2022_us_county_500k.zip
+   Shipped unmodified (repro-bundle/lab/fatal_hotspot_vs_systemic/data/census/).
+   Use constraints, quoted from the file's own metadata: "These products are
+   free to use in a product or publication, however acknowledgement must be
+   given to the U.S. Census Bureau as the source." The same metadata says the
+   file is meant for display at 1:500,000 and should not be used for precise
+   geographic analysis; the note's county-boundary sensitivity study
+   (repro-bundle/depth/county_boundary_sensitivity/) and its limitation line
+   address that. The TIGER/Line metadata files in that folder are also Census
+   Bureau products (source: U.S. Census Bureau); the 83 MB TIGER/Line zip is
+   not shipped.
+
+4. Federal Highway Administration (FHWA). Two short excerpts of the FHWA page
+   https://highways.dot.gov/safety/data-analysis-tools/systemic/why-systemic-approach
+   are shipped (repro-bundle/sources/ and repro-bundle/lab/.../sources/
+   fhwa_why_systemic.txt). FHWA site disclaimer (https://www.fhwa.dot.gov/disclaim.cfm):
+   "Information presented on this web site is considered public information
+   and may be distributed or copied." Addendum §8 uses HPMS 2022 data through
+   a companion project; no HPMS data is shipped here.
+
+5. Not shipped, cited only (listed by sha256 in repro-bundle/NOT_SHIPPED.tsv):
+   an Alameda County high-injury network document, the San Francisco 2022
+   high-injury network document, and a text extract of an MDPI journal article
+   (doi:10.3390/su16041537).
+
+6. Build tools. The PDF is built with tectonic. No tool, TeX support file,
+   Python wheel or font is shipped; each keeps its own licence.
+
+The files under repro-bundle/ are the frozen reviewed bundle. Its own NOTICE,
+README and other files say "internal only", "licence TBD" or "do not publish";
+that wording is historical and is superseded by LICENSE, LICENSE-paper and
+this NOTICE.

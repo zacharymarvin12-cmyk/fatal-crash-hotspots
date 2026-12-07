@@ -1,0 +1,136 @@
+universe cells 352387 counties 290 FARS rows dropped (invalid coords, US 2016-2024) 1381
+selection (info only) H sigma_km->capture {0.0: 0.25620275678079146, 1.0: 0.35153401511783017, 2.0: 0.3529568697198755, 3.0: 0.3488661627389951, 5.0: 0.3323254779902179} chosen 2.0
+selection S alpha->capture {1e-06: 0.4364606491774122, 0.0001: 0.43654957759004004, 0.01: 0.44037349933303693, 1.0: 0.44108492663405957, 10.0: 0.44108492663405957} chosen 1.0
+NB k 1.9114 info events 24859
+test events [2023, 2024] (universe) 7321
+PRIMARY q=0.05 captures {'H': 0.3766, 'S': 0.4461, 'C': 0.4152, 'R': 0.3866, 'RAND': 0.0453}
+   S-H {'est': 0.06952602103537768, 'se': 0.014095852780322155, 'lo': 0.044045404137612036, 'hi': 0.09992296218603884} A_BETTER
+   C-H {'est': 0.03865592132222374, 'se': 0.013908667596428536, 'lo': 0.013034449124047241, 'hi': 0.06792649141256012} A_BETTER
+   C-S {'est': -0.03087009971315394, 'se': 0.006041188595256916, 'lo': -0.04277510596535223, 'hi': -0.01913155249694452} B_BETTER
+   S-R {'est': 0.059554705641305834, 'se': 0.009455088287854489, 'lo': 0.041536176942200756, 'hi': 0.07894450798894415} A_BETTER
+   H-R {'est': -0.009971315394071848, 'se': 0.009112454793342035, 'lo': -0.02907974579855151, 'hi': 0.006465505620831077} EQUIVALENT
+   S-RAND {'est': 0.40076492282475074, 'se': 0.035112655118135196, 'lo': 0.3314678945316015, 'hi': 0.46827988588176594} A_BETTER
+HGB cross-fit cpu_s 20.8
+SENS q0.01 captures {'H': 0.175, 'S': 0.1882, 'C': 0.2026, 'R': 0.1681, 'RAND': 0.0075}
+   S-H {'est': 0.0132, 'se': 0.0185, 'lo': -0.0243, 'hi': 0.0482} INCONCLUSIVE
+   C-H {'est': 0.0276, 'se': 0.016, 'lo': -0.0052, 'hi': 0.0577} INCONCLUSIVE
+   C-S {'est': 0.0143, 'se': 0.0056, 'lo': 0.0031, 'hi': 0.0248} EQUIVALENT
+   S-R {'est': 0.0201, 'se': 0.0079, 'lo': 0.0042, 'hi': 0.0354} INCONCLUSIVE
+   H-R {'est': 0.0068, 'se': 0.0176, 'lo': -0.0247, 'hi': 0.0421} INCONCLUSIVE
+   S-RAND {'est': 0.1807, 'se': 0.032, 'lo': 0.1205, 'hi': 0.2436} A_BETTER
+SENS q0.1 captures {'H': 0.499, 'S': 0.5884, 'C': 0.5845, 'R': 0.5331, 'RAND': 0.1}
+   S-H {'est': 0.0895, 'se': 0.0126, 'lo': 0.0664, 'hi': 0.1158} A_BETTER
+   C-H {'est': 0.0855, 'se': 0.0138, 'lo': 0.0604, 'hi': 0.1149} A_BETTER
+   C-S {'est': -0.004, 'se': 0.005, 'lo': -0.0135, 'hi': 0.0062} EQUIVALENT
+   S-R {'est': 0.0553, 'se': 0.0085, 'lo': 0.0394, 'hi': 0.0729} A_BETTER
+   H-R {'est': -0.0341, 'se': 0.0094, 'lo': -0.053, 'hi': -0.0168} B_BETTER
+   S-RAND {'est': 0.4885, 'se': 0.0313, 'lo': 0.4236, 'hi': 0.5467} A_BETTER
+SENS roadkm_budget_q0.05 captures {'H': 0.1214, 'S': 0.0768, 'C': 0.1635, 'RAND': 0.0453, 'ncells_H': 31416, 'ncells_S': 62900, 'ncells_C': 43867, 'ncells_RAND': 17652}
+   S-H {'est': -0.0447, 'se': 0.0252, 'lo': -0.0987, 'hi': -0.0039} B_BETTER
+   C-H {'est': 0.0421, 'se': 0.0149, 'lo': 0.0092, 'hi': 0.0669} A_BETTER
+   C-S {'est': 0.0867, 'se': 0.0123, 'lo': 0.0638, 'hi': 0.1111} A_BETTER
+   S-RAND {'est': 0.0314, 'se': 0.0119, 'lo': 0.0107, 'hi': 0.0558} A_BETTER
+SENS H_sigma0.0 captures {'H': 0.3493, 'S': 0.4461, 'C': 0.4152, 'R': 0.3866, 'RAND': 0.0453}
+   S-H {'est': 0.0968, 'se': 0.0086, 'lo': 0.0794, 'hi': 0.1127} A_BETTER
+   C-H {'est': 0.066, 'se': 0.0056, 'lo': 0.0541, 'hi': 0.0759} A_BETTER
+   C-S {'est': -0.0309, 'se': 0.006, 'lo': -0.0428, 'hi': -0.0191} B_BETTER
+   S-R {'est': 0.0596, 'se': 0.0095, 'lo': 0.0415, 'hi': 0.0789} A_BETTER
+   H-R {'est': -0.0373, 'se': 0.013, 'lo': -0.0612, 'hi': -0.0104} B_BETTER
+   S-RAND {'est': 0.4008, 'se': 0.0351, 'lo': 0.3315, 'hi': 0.4683} A_BETTER
+SENS H_sigma2.0 captures {'H': 0.3766, 'S': 0.4461, 'C': 0.4152, 'R': 0.3866, 'RAND': 0.0453}
+   S-H {'est': 0.0695, 'se': 0.0141, 'lo': 0.044, 'hi': 0.0999} A_BETTER
+   C-H {'est': 0.0387, 'se': 0.0139, 'lo': 0.013, 'hi': 0.0679} A_BETTER
+   C-S {'est': -0.0309, 'se': 0.006, 'lo': -0.0428, 'hi': -0.0191} B_BETTER
+   S-R {'est': 0.0596, 'se': 0.0095, 'lo': 0.0415, 'hi': 0.0789} A_BETTER
+   H-R {'est': -0.01, 'se': 0.0091, 'lo': -0.0291, 'hi': 0.0065} EQUIVALENT
+   S-RAND {'est': 0.4008, 'se': 0.0351, 'lo': 0.3315, 'hi': 0.4683} A_BETTER
+SENS H_3yr_2020_2022 captures {'H': 0.3583, 'S': 0.4461, 'C': 0.4152, 'R': 0.3866, 'RAND': 0.0453}
+   S-H {'est': 0.0878, 'se': 0.0139, 'lo': 0.0621, 'hi': 0.1165} A_BETTER
+   C-H {'est': 0.057, 'se': 0.0136, 'lo': 0.0316, 'hi': 0.0859} A_BETTER
+   C-S {'est': -0.0309, 'se': 0.006, 'lo': -0.0428, 'hi': -0.0191} B_BETTER
+   S-R {'est': 0.0596, 'se': 0.0095, 'lo': 0.0415, 'hi': 0.0789} A_BETTER
+   H-R {'est': -0.0283, 'se': 0.0091, 'lo': -0.0468, 'hi': -0.0111} INCONCLUSIVE
+   S-RAND {'est': 0.4008, 'se': 0.0351, 'lo': 0.3315, 'hi': 0.4683} A_BETTER
+SENS S_hgb_countyCV captures {'H': 0.3766, 'S': 0.4501, 'C': 0.462, 'R': 0.3866, 'RAND': 0.0453}
+   S-H {'est': 0.0735, 'se': 0.0143, 'lo': 0.0479, 'hi': 0.1041} A_BETTER
+   C-H {'est': 0.0854, 'se': 0.0141, 'lo': 0.0596, 'hi': 0.1149} A_BETTER
+   C-S {'est': 0.0119, 'se': 0.0037, 'lo': 0.0047, 'hi': 0.0195} EQUIVALENT
+   S-R {'est': 0.0635, 'se': 0.0096, 'lo': 0.0455, 'hi': 0.0826} A_BETTER
+   H-R {'est': -0.01, 'se': 0.0091, 'lo': -0.0291, 'hi': 0.0065} EQUIVALENT
+   S-RAND {'est': 0.4047, 'se': 0.0348, 'lo': 0.3368, 'hi': 0.4706} A_BETTER
+SENS test_2023_only captures {'H': 0.3846, 'S': 0.4471, 'C': 0.4229, 'R': 0.3881, 'RAND': 0.044}
+   S-H {'est': 0.0624, 'se': 0.016, 'lo': 0.0339, 'hi': 0.097} A_BETTER
+   C-H {'est': 0.0383, 'se': 0.0153, 'lo': 0.0107, 'hi': 0.0706} A_BETTER
+   C-S {'est': -0.0241, 'se': 0.0078, 'lo': -0.0395, 'hi': -0.0095} INCONCLUSIVE
+   S-R {'est': 0.059, 'se': 0.0111, 'lo': 0.0385, 'hi': 0.0816} A_BETTER
+   H-R {'est': -0.0035, 'se': 0.0103, 'lo': -0.0244, 'hi': 0.0152} EQUIVALENT
+   S-RAND {'est': 0.4031, 'se': 0.038, 'lo': 0.3283, 'hi': 0.4745} A_BETTER
+SENS test_2024_only captures {'H': 0.3682, 'S': 0.4451, 'C': 0.4072, 'R': 0.385, 'RAND': 0.0468}
+   S-H {'est': 0.0769, 'se': 0.0146, 'lo': 0.0499, 'hi': 0.1075} A_BETTER
+   C-H {'est': 0.039, 'se': 0.0152, 'lo': 0.0105, 'hi': 0.0707} A_BETTER
+   C-S {'est': -0.0379, 'se': 0.0085, 'lo': -0.0544, 'hi': -0.0215} B_BETTER
+   S-R {'est': 0.0602, 'se': 0.0104, 'lo': 0.0395, 'hi': 0.08} A_BETTER
+   H-R {'est': -0.0167, 'se': 0.0111, 'lo': -0.0396, 'hi': 0.0036} INCONCLUSIVE
+   S-RAND {'est': 0.3983, 'se': 0.0331, 'lo': 0.3312, 'hi': 0.463} A_BETTER
+SENS excl_interstate_FUNC_SYS1 captures {'H': 0.3505, 'S': 0.3916, 'C': 0.3803, 'R': 0.3669, 'RAND': 0.0466}
+   S-H {'est': 0.0412, 'se': 0.0136, 'lo': 0.016, 'hi': 0.0706} A_BETTER
+   C-H {'est': 0.0298, 'se': 0.0139, 'lo': 0.0043, 'hi': 0.0597} INCONCLUSIVE
+   C-S {'est': -0.0114, 'se': 0.0066, 'lo': -0.0241, 'hi': 0.002} EQUIVALENT
+   S-R {'est': 0.0248, 'se': 0.009, 'lo': 0.0074, 'hi': 0.0428} INCONCLUSIVE
+   H-R {'est': -0.0164, 'se': 0.0095, 'lo': -0.0355, 'hi': 0.0015} INCONCLUSIVE
+   S-RAND {'est': 0.345, 'se': 0.0366, 'lo': 0.275, 'hi': 0.417} A_BETTER
+SENS excl_repeat_coords captures {'H': 0.3707, 'S': 0.4416, 'C': 0.4063, 'R': 0.382, 'RAND': 0.0455}
+   S-H {'est': 0.0709, 'se': 0.0141, 'lo': 0.0454, 'hi': 0.1012} A_BETTER
+   C-H {'est': 0.0357, 'se': 0.0138, 'lo': 0.0106, 'hi': 0.0644} A_BETTER
+   C-S {'est': -0.0352, 'se': 0.0061, 'lo': -0.0474, 'hi': -0.0236} B_BETTER
+   S-R {'est': 0.0595, 'se': 0.0093, 'lo': 0.0415, 'hi': 0.0787} A_BETTER
+   H-R {'est': -0.0114, 'se': 0.0092, 'lo': -0.0307, 'hi': 0.0053} INCONCLUSIVE
+   S-RAND {'est': 0.3961, 'se': 0.0335, 'lo': 0.3302, 'hi': 0.4603} A_BETTER
+SENS cells_2km captures {'H': 0.3965, 'S': 0.4207, 'C': 0.4293, 'R': 0.3851, 'RAND': 0.0516}
+   S-H {'est': 0.0242, 'se': 0.0095, 'lo': 0.007, 'hi': 0.0439} INCONCLUSIVE
+   C-H {'est': 0.0328, 'se': 0.0087, 'lo': 0.017, 'hi': 0.0506} A_BETTER
+   C-S {'est': 0.0086, 'se': 0.0044, 'lo': 0.0001, 'hi': 0.0176} EQUIVALENT
+   S-R {'est': 0.0356, 'se': 0.0069, 'lo': 0.0233, 'hi': 0.05} A_BETTER
+   H-R {'est': 0.0114, 'se': 0.0084, 'lo': -0.0055, 'hi': 0.0266} EQUIVALENT
+   S-RAND {'est': 0.3692, 'se': 0.04, 'lo': 0.2934, 'hi': 0.4449} A_BETTER
+SENS peds_only_DESCRIPTIVE captures {'H': 0.6016, 'S': 0.6765, 'C': 0.6247, 'R': 0.6351, 'RAND': 0.0438}
+   S-H {'est': 0.0749, 'se': 0.0251, 'lo': 0.035, 'hi': 0.1316} A_BETTER
+   C-H {'est': 0.0231, 'se': 0.0209, 'lo': -0.0131, 'hi': 0.0686} INCONCLUSIVE
+   C-S {'est': -0.0518, 'se': 0.0141, 'lo': -0.0801, 'hi': -0.0266} B_BETTER
+   S-R {'est': 0.0414, 'se': 0.0156, 'lo': 0.0132, 'hi': 0.074} A_BETTER
+   H-R {'est': -0.0335, 'se': 0.0171, 'lo': -0.0724, 'hi': -0.0042} B_BETTER
+   S-RAND {'est': 0.6327, 'se': 0.0353, 'lo': 0.5535, 'hi': 0.6941} A_BETTER
+SENS state_AL_STRATUM captures {'H': 0.3479, 'S': 0.4246, 'C': 0.391, 'R': 0.3546, 'RAND': 0.0532}
+   S-H {'est': 0.0768, 'se': 0.0311, 'lo': 0.0212, 'hi': 0.1446} A_BETTER
+   C-H {'est': 0.0431, 'se': 0.0269, 'lo': -0.0039, 'hi': 0.1006} INCONCLUSIVE
+   C-S {'est': -0.0336, 'se': 0.0117, 'lo': -0.0574, 'hi': -0.0108} B_BETTER
+   S-R {'est': 0.07, 'se': 0.0269, 'lo': 0.0217, 'hi': 0.1274} A_BETTER
+   H-R {'est': -0.0067, 'se': 0.0125, 'lo': -0.0331, 'hi': 0.0162} INCONCLUSIVE
+   S-RAND {'est': 0.3714, 'se': 0.0428, 'lo': 0.2788, 'hi': 0.4465} A_BETTER
+SENS state_MS_STRATUM captures {'H': 0.3479, 'S': 0.4207, 'C': 0.3931, 'R': 0.3602, 'RAND': 0.046}
+   S-H {'est': 0.0728, 'se': 0.0227, 'lo': 0.0297, 'hi': 0.1193} A_BETTER
+   C-H {'est': 0.0452, 'se': 0.0207, 'lo': 0.0073, 'hi': 0.0861} A_BETTER
+   C-S {'est': -0.0276, 'se': 0.0163, 'lo': -0.0591, 'hi': 0.0038} INCONCLUSIVE
+   S-R {'est': 0.0605, 'se': 0.0167, 'lo': 0.0294, 'hi': 0.0937} A_BETTER
+   H-R {'est': -0.0123, 'se': 0.0165, 'lo': -0.047, 'hi': 0.0192} INCONCLUSIVE
+   S-RAND {'est': 0.3747, 'se': 0.0399, 'lo': 0.2902, 'hi': 0.4478} A_BETTER
+SENS state_SC_STRATUM captures {'H': 0.2981, 'S': 0.383, 'C': 0.3606, 'R': 0.3231, 'RAND': 0.05}
+   S-H {'est': 0.0849, 'se': 0.0231, 'lo': 0.0416, 'hi': 0.1321} A_BETTER
+   C-H {'est': 0.0625, 'se': 0.0192, 'lo': 0.0264, 'hi': 0.1028} A_BETTER
+   C-S {'est': -0.0224, 'se': 0.0115, 'lo': -0.0446, 'hi': -0.0006} INCONCLUSIVE
+   S-R {'est': 0.0599, 'se': 0.0176, 'lo': 0.0288, 'hi': 0.0952} A_BETTER
+   H-R {'est': -0.025, 'se': 0.0182, 'lo': -0.0644, 'hi': 0.0059} INCONCLUSIVE
+   S-RAND {'est': 0.333, 'se': 0.0375, 'lo': 0.251, 'hi': 0.3984} A_BETTER
+SENS state_TN_STRATUM captures {'H': 0.4567, 'S': 0.4957, 'C': 0.4715, 'R': 0.449, 'RAND': 0.0497}
+   S-H {'est': 0.0389, 'se': 0.0272, 'lo': -0.0021, 'hi': 0.1033} INCONCLUSIVE
+   C-H {'est': 0.0147, 'se': 0.0286, 'lo': -0.0271, 'hi': 0.0839} INCONCLUSIVE
+   C-S {'est': -0.0242, 'se': 0.01, 'lo': -0.0426, 'hi': -0.0023} INCONCLUSIVE
+   S-R {'est': 0.0467, 'se': 0.013, 'lo': 0.0255, 'hi': 0.0763} A_BETTER
+   H-R {'est': 0.0078, 'se': 0.0196, 'lo': -0.037, 'hi': 0.039} INCONCLUSIVE
+   S-RAND {'est': 0.4459, 'se': 0.0858, 'lo': 0.2557, 'hi': 0.5827} A_BETTER
+SENS NULL_S_permuted_features captures {'H': 0.3766, 'S': 0.0691, 'C': 0.4152, 'R': 0.3866, 'RAND': 0.0453}
+   S-RAND {'est': 0.0238, 'se': 0.0119, 'lo': 0.001, 'hi': 0.0471} INCONCLUSIVE
+   S-H {'est': -0.3075, 'se': 0.0491, 'lo': -0.4008, 'hi': -0.2115} B_BETTER
+CALL (primary, S-H systemic vs history): {'branch': 'A_BETTER', 'lab_call': 'GO', 'robustness': 'ROBUST', 'failing_core_sensitivities': []}
+CALL (secondary, C-H combined vs history): {'branch': 'A_BETTER', 'lab_call': 'GO', 'robustness': 'ROBUST', 'failing_core_sensitivities': []}
+cpu_s 48.4 wall_s 48.1

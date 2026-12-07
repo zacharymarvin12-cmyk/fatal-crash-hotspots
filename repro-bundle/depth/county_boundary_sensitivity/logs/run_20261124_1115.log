@@ -1,0 +1,20 @@
+== start 2026-11-24 11:15:28 EST
+   TIGER zip sha256 a48c6e018d80e5557720971831a37120450f02c6d934687ccb3c26314ae8bda6 (expected a48c6e018d80e5557720971831a37120450f02c6d934687ccb3c26314ae8bda6)
+== rerun --boundary cb500k  2026-11-24 11:15:28 EST
+   universe cells 352387 counties 290 FARS rows dropped (invalid coords, US 2016-2024) 1381
+   CALL (primary, S-H systemic vs history): {'branch': 'A_BETTER', 'lab_call': 'GO', 'robustness': 'ROBUST', 'failing_core_sensitivities': []}
+   CALL (secondary, C-H combined vs history): {'branch': 'A_BETTER', 'lab_call': 'GO', 'robustness': 'ROBUST', 'failing_core_sensitivities': []}
+   wall 55 s
+== rerun --boundary tiger  2026-11-24 11:16:23 EST
+   universe cells 352642 counties 290 FARS rows dropped (invalid coords, US 2016-2024) 1381
+   CALL (primary, S-H systemic vs history): {'branch': 'A_BETTER', 'lab_call': 'GO', 'robustness': 'ROBUST', 'failing_core_sensitivities': []}
+   CALL (secondary, C-H combined vs history): {'branch': 'A_BETTER', 'lab_call': 'GO', 'robustness': 'ROBUST', 'failing_core_sensitivities': []}
+   wall 60 s
+== county assignment diff  2026-11-24 11:17:23 EST
+   wall 12 s
+== compare  2026-11-24 11:17:35 EST
+   REPRO cb500k vs frozen outputs/results.json: 551 leaves; non-machine diffs 0; machine leaves 2 -> IDENTICAL
+== test  2026-11-24 11:17:35 EST
+   -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+   2 passed, 290 warnings in 2.62s
+== done 2026-11-24 11:17:38 EST rc=0

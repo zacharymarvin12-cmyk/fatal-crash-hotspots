@@ -1,0 +1,103 @@
+{
+  "name": "fatal_hotspot_vs_systemic public note (paper/note.md, paper/note.tex)",
+  "root": "../..",
+  "papers": [
+    "paper/note.md",
+    "paper/note.tex"
+  ],
+  "lock_prefix": "NO_LOCK_release_discover",
+  "results": {
+    "R": "repro-bundle/lab/fatal_hotspot_vs_systemic/outputs/results.json",
+    "VMT": "repro-bundle/provenance/vmt_results.json"
+  },
+  "exclude_keys": [
+    "cpu_s",
+    "wall_s",
+    "mem",
+    "mem_mb",
+    "maxrss",
+    "elapsed_s"
+  ],
+  "external_sections": "^(?:\\d+\\.\\s*)?(Introduction|Related Work|References)",
+  "scope": [
+    {
+      "section_re": "Addendum",
+      "labels": [
+        "VMT"
+      ]
+    },
+    {
+      "section_re": "Abstract|Reproducibility",
+      "labels": [
+        "R",
+        "VMT"
+      ]
+    },
+    {
+      "section_re": ".",
+      "labels": [
+        "R"
+      ]
+    }
+  ],
+  "derived": {
+    "D2_offI_share": "(J['R']['primary']['deltas']['S-H']['est'] - J['R']['sensitivities']['excl_interstate_FUNC_SYS1']['deltas']['S-H']['est']) / J['R']['primary']['deltas']['S-H']['est']",
+    "D4_n_sensitivities": "float(len(J['R']['sensitivities']))",
+    "CD1_GA_ratio": "J['VMT']['GA']['deltas']['VG-R']['est'] / J['VMT']['GA']['deltas']['S-R']['est']",
+    "CD1_4state_ratio": "J['VMT']['4state']['deltas']['VG-R']['est'] / J['VMT']['4state']['deltas']['S-R']['est']"
+  },
+  "text_sources": [
+    "repro-bundle/lab/fatal_hotspot_vs_systemic/PREREG.md",
+    "repro-bundle/lab/fatal_hotspot_vs_systemic/AMENDMENTS.md",
+    "repro-bundle/lab/fatal_hotspot_vs_systemic/RESULTS.md",
+    "repro-bundle/lab/fatal_hotspot_vs_systemic/REVIEW_RESULT.md",
+    "repro-bundle/lab/fatal_hotspot_vs_systemic/outputs/run_log.txt",
+    "repro-bundle/lab/fatal_hotspot_vs_systemic/README.md"
+  ],
+  "pin_prefer": [
+    {
+      "section_re": "^Abstract",
+      "path_re": [
+        "^R\\.primary\\.",
+        "^R\\.sensitivities\\.excl_interstate_FUNC_SYS1\\.deltas\\.S-H",
+        "^R\\.sensitivities\\.cells_2km\\.",
+        "^VMT\\.GA\\.(captures|deltas)"
+      ]
+    },
+    {
+      "section_re": "Addendum",
+      "path_re": [
+        "^VMT\\.GA\\.(captures|deltas|calls)",
+        "^VMT\\.4state\\.(captures|deltas)",
+        "^VMT\\.GA\\.",
+        "^VMT\\.4state\\.",
+        "^VMT\\."
+      ]
+    },
+    {
+      "section_re": ".",
+      "path_re": [
+        "^R\\.primary\\.",
+        "^R\\.sensitivities\\.",
+        "^R\\.",
+        "^derived\\.",
+        "^VMT\\."
+      ]
+    }
+  ],
+  "audit_key_sections": "Abstract|Results|Table",
+  "declared_nonjson": [
+    {
+      "printed": [
+        "0.05",
+        "0.03",
+        "-0.03",
+        "0.04"
+      ],
+      "context_re": "capture\\(\\s*\\w+\\s*,\\s*\\$?0\\.05|q\\s*=\\s*\\$?0\\.05|margin|\\bm\\s*=\\s*\\$?0\\.0[34]|at least\\s*\\$?0\\.03|at most\\s*\\$?\\s*(?:[\u2212-]|\\\\?\\(?-)",
+      "why": "pre-registered design constants (budget q=0.05, decision margin m=0.03 / Georgia 0.04) from PREREG, not result leaves"
+    }
+  ],
+  "primary_re": "^R\\.primary\\.",
+  "control_d_sections": "Abstract"
+}

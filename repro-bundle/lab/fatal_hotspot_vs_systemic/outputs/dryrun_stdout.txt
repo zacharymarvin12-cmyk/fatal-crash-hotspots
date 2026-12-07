@@ -1,0 +1,150 @@
+https://static.nhtsa.gov/nhtsa/downloads/FARS/2016/National/FARS2016NationalCSV.zip	data/fars/FARS2016NationalCSV.zip	26804304	44a452a25cb064bf680d4851ff3ad63d7e2d13704a58a1b287b4e02a7cebff0f
+https://static.nhtsa.gov/nhtsa/downloads/FARS/2017/National/FARS2017NationalCSV.zip	data/fars/FARS2017NationalCSV.zip	26826649	1a886757b7bf611c883cc9039e0f3cf1915142dcb0e31fcbaa14c96aab2385c4
+https://static.nhtsa.gov/nhtsa/downloads/FARS/2018/National/FARS2018NationalCSV.zip	data/fars/FARS2018NationalCSV.zip	26874597	bd0c5473e3f0eaf44c3236000225e5ca90070884684d1b69036062b2ddbdaf2e
+https://static.nhtsa.gov/nhtsa/downloads/FARS/2019/National/FARS2019NationalCSV.zip	data/fars/FARS2019NationalCSV.zip	26974033	0974abb92cfb04fa022631a838a3f46555025f2b011ee78ecad15bcf86c60f31
+https://static.nhtsa.gov/nhtsa/downloads/FARS/2020/National/FARS2020NationalCSV.zip	data/fars/FARS2020NationalCSV.zip	31016385	b2806902b3da9b45c632499f82e1c74fd108238ae7f67e108ebf40360ee4c9c3
+https://static.nhtsa.gov/nhtsa/downloads/FARS/2021/National/FARS2021NationalCSV.zip	data/fars/FARS2021NationalCSV.zip	35190858	743c19a13884614430d295289e655c5ad32b0a025a11e5b2149dfb57acae389b
+https://static.nhtsa.gov/nhtsa/downloads/FARS/2022/National/FARS2022NationalCSV.zip	data/fars/FARS2022NationalCSV.zip	34689724	989448d7a2f3964264c96a3cdb220f6c413c782a33eb759781f520c5acb5f744
+https://static.nhtsa.gov/nhtsa/downloads/FARS/2023/National/FARS2023NationalCSV.zip	data/fars/FARS2023NationalCSV.zip	34174899	edde841eb493e55751961b36bac2d1ce8750f601cb8e6e183a525723bb62bab0
+https://static.nhtsa.gov/nhtsa/downloads/FARS/2024/National/FARS2024NationalCSV.zip	data/fars/FARS2024NationalCSV.zip	32672161	5112727a8c0dc91ffee27ca05bddb073934f2d192ce4fae997da767dccdbe04f
+https://www2.census.gov/geo/tiger/GENZ2022/shp/cb_2022_us_county_500k.zip	data/census/cb_2022_us_county_500k.zip	11656552	4a2c23c5486916115137fed7e84a32a4dcfeae453d02840d3e3f1fd8efc3ba58
+https://download.geofabrik.de/north-america/us/alabama-230101.osm.pbf	data/osm/alabama-230101.osm.pbf	107762299	d780a49c62aa587083a9421556824bab445ce2a998272f88a58396f72390c7a6
+https://download.geofabrik.de/north-america/us/mississippi-230101.osm.pbf	data/osm/mississippi-230101.osm.pbf	83538815	20fbbabcecb90ef0480f7541c8d201491777c8b18a2883786ce7da2642017cf6
+https://download.geofabrik.de/north-america/us/south-carolina-230101.osm.pbf	data/osm/south-carolina-230101.osm.pbf	135347829	61b799c77fbfc6f7f6c3f220066c4cef01d4ec0a46c9a40469b4fa851a94bed5
+https://download.geofabrik.de/north-america/us/tennessee-230101.osm.pbf	data/osm/tennessee-230101.osm.pbf	140816143	047ee259778fc017331a0af19bb7fe55a31d3ebc520c866c183c8ba810fb7a21
+universe cells 352387 counties 290 FARS rows dropped (invalid coords, US 2016-2024) 1082
+selection (info only) H sigma_km->capture {0.0: 0.16501300452750217, 1.0: 0.30603988055100667, 2.0: 0.32395722955399286, 3.0: 0.32492052788748677, 5.0: 0.3137462672189577} chosen 3.0
+selection S alpha->capture {1e-06: 0.42992004623832003, 0.0001: 0.43001637607166937, 0.01: 0.43194297273865717, 1.0: 0.43454387823909063, 10.0: 0.4347365379057894} chosen 10.0
+NB k 7.8672 info events 17196
+test events [2021, 2022] (universe) [DRYRUN: cell-shuffled] 7663
+PRIMARY q=0.05 captures {'H': 0.0534, 'S': 0.0472, 'C': 0.0483, 'R': 0.0497, 'RAND': 0.0455}
+   S-H {'est': -0.00613336813258515, 'se': 0.005208635544894763, 'lo': -0.01685954923337316, 'hi': 0.003698737050843845} EQUIVALENT
+   C-H {'est': -0.005089390578102571, 'se': 0.0055272471693955496, 'lo': -0.015965322919511464, 'hi': 0.005196242578301382} EQUIVALENT
+   C-S {'est': 0.0010439775544825785, 'se': 0.0033082654280802274, 'lo': -0.0056561046784345485, 'hi': 0.007309886794953612} EQUIVALENT
+   S-R {'est': -0.0024794466918961243, 'se': 0.0030747690287580695, 'lo': -0.00885934230639256, 'hi': 0.003182535040120716} EQUIVALENT
+   H-R {'est': 0.0036539214406890253, 'se': 0.004152559969385877, 'lo': -0.004271672059234535, 'hi': 0.012146128781803645} EQUIVALENT
+   S-RAND {'est': 0.0016964635260341902, 'se': 0.005424727852755386, 'lo': -0.008326846344673238, 'hi': 0.012067061420486042} EQUIVALENT
+HGB cross-fit cpu_s 19.4
+SENS q0.01 captures {'H': 0.0098, 'S': 0.01, 'C': 0.0098, 'R': 0.0087, 'RAND': 0.0078}
+   S-H {'est': 0.0003, 'se': 0.0025, 'lo': -0.0052, 'hi': 0.0049} EQUIVALENT
+   C-H {'est': 0.0, 'se': 0.0023, 'lo': -0.0047, 'hi': 0.0041} EQUIVALENT
+   C-S {'est': -0.0003, 'se': 0.0013, 'lo': -0.0029, 'hi': 0.0023} EQUIVALENT
+   S-R {'est': 0.0013, 'se': 0.0014, 'lo': -0.0014, 'hi': 0.0042} EQUIVALENT
+   H-R {'est': 0.001, 'se': 0.0018, 'lo': -0.0021, 'hi': 0.0047} EQUIVALENT
+   S-RAND {'est': 0.0022, 'se': 0.0021, 'lo': -0.0018, 'hi': 0.0063} EQUIVALENT
+SENS q0.1 captures {'H': 0.1011, 'S': 0.0985, 'C': 0.0984, 'R': 0.0983, 'RAND': 0.101}
+   S-H {'est': -0.0026, 'se': 0.0067, 'lo': -0.0162, 'hi': 0.0102} EQUIVALENT
+   C-H {'est': -0.0027, 'se': 0.0068, 'lo': -0.0164, 'hi': 0.0107} EQUIVALENT
+   C-S {'est': -0.0001, 'se': 0.0028, 'lo': -0.0055, 'hi': 0.0054} EQUIVALENT
+   S-R {'est': 0.0003, 'se': 0.004, 'lo': -0.0077, 'hi': 0.0081} EQUIVALENT
+   H-R {'est': 0.0029, 'se': 0.0064, 'lo': -0.0093, 'hi': 0.0153} EQUIVALENT
+   S-RAND {'est': -0.0025, 'se': 0.0081, 'lo': -0.0184, 'hi': 0.0134} EQUIVALENT
+SENS roadkm_budget_q0.05 captures {'H': 0.1045, 'S': 0.2169, 'C': 0.1236, 'RAND': 0.0457, 'ncells_H': 35421, 'ncells_S': 73750, 'ncells_C': 42825, 'ncells_RAND': 17652}
+   S-H {'est': 0.1124, 'se': 0.0092, 'lo': 0.0939, 'hi': 0.1307} A_BETTER
+   C-H {'est': 0.0191, 'se': 0.0068, 'lo': 0.0056, 'hi': 0.0322} INCONCLUSIVE
+   C-S {'est': -0.0933, 'se': 0.0055, 'lo': -0.104, 'hi': -0.0826} B_BETTER
+   S-RAND {'est': 0.1712, 'se': 0.0066, 'lo': 0.1581, 'hi': 0.1843} A_BETTER
+SENS H_sigma0.0 captures {'H': 0.0462, 'S': 0.0472, 'C': 0.0483, 'R': 0.0497, 'RAND': 0.0455}
+   S-H {'est': 0.001, 'se': 0.0041, 'lo': -0.0066, 'hi': 0.0092} EQUIVALENT
+   C-H {'est': 0.0021, 'se': 0.0018, 'lo': -0.0015, 'hi': 0.0057} EQUIVALENT
+   C-S {'est': 0.001, 'se': 0.0033, 'lo': -0.0057, 'hi': 0.0073} EQUIVALENT
+   S-R {'est': -0.0025, 'se': 0.0031, 'lo': -0.0089, 'hi': 0.0032} EQUIVALENT
+   H-R {'est': -0.0035, 'se': 0.0048, 'lo': -0.0132, 'hi': 0.0056} EQUIVALENT
+   S-RAND {'est': 0.0017, 'se': 0.0054, 'lo': -0.0083, 'hi': 0.0121} EQUIVALENT
+SENS H_sigma2.0 captures {'H': 0.0522, 'S': 0.0472, 'C': 0.0483, 'R': 0.0497, 'RAND': 0.0455}
+   S-H {'est': -0.005, 'se': 0.0041, 'lo': -0.0133, 'hi': 0.0027} EQUIVALENT
+   C-H {'est': -0.0039, 'se': 0.0044, 'lo': -0.0125, 'hi': 0.0045} EQUIVALENT
+   C-S {'est': 0.001, 'se': 0.0033, 'lo': -0.0057, 'hi': 0.0073} EQUIVALENT
+   S-R {'est': -0.0025, 'se': 0.0031, 'lo': -0.0089, 'hi': 0.0032} EQUIVALENT
+   H-R {'est': 0.0025, 'se': 0.0036, 'lo': -0.0046, 'hi': 0.0094} EQUIVALENT
+   S-RAND {'est': 0.0017, 'se': 0.0054, 'lo': -0.0083, 'hi': 0.0121} EQUIVALENT
+SENS H_3yr_2020_2022 captures {'H': 0.0532, 'S': 0.0472, 'C': 0.0483, 'R': 0.0497, 'RAND': 0.0455}
+   S-H {'est': -0.006, 'se': 0.0053, 'lo': -0.0169, 'hi': 0.0037} EQUIVALENT
+   C-H {'est': -0.005, 'se': 0.0054, 'lo': -0.0164, 'hi': 0.005} EQUIVALENT
+   C-S {'est': 0.001, 'se': 0.0033, 'lo': -0.0057, 'hi': 0.0073} EQUIVALENT
+   S-R {'est': -0.0025, 'se': 0.0031, 'lo': -0.0089, 'hi': 0.0032} EQUIVALENT
+   H-R {'est': 0.0035, 'se': 0.0046, 'lo': -0.005, 'hi': 0.0129} EQUIVALENT
+   S-RAND {'est': 0.0017, 'se': 0.0054, 'lo': -0.0083, 'hi': 0.0121} EQUIVALENT
+SENS S_hgb_countyCV captures {'H': 0.0534, 'S': 0.0472, 'C': 0.0474, 'R': 0.0497, 'RAND': 0.0455}
+   S-H {'est': -0.0061, 'se': 0.0059, 'lo': -0.0184, 'hi': 0.0053} EQUIVALENT
+   C-H {'est': -0.006, 'se': 0.0056, 'lo': -0.0173, 'hi': 0.0045} EQUIVALENT
+   C-S {'est': 0.0001, 'se': 0.0013, 'lo': -0.0025, 'hi': 0.0029} EQUIVALENT
+   S-R {'est': -0.0025, 'se': 0.0037, 'lo': -0.01, 'hi': 0.0042} EQUIVALENT
+   H-R {'est': 0.0037, 'se': 0.0042, 'lo': -0.0043, 'hi': 0.0121} EQUIVALENT
+   S-RAND {'est': 0.0017, 'se': 0.0047, 'lo': -0.0073, 'hi': 0.0106} EQUIVALENT
+SENS test_2021_only captures {'H': 0.0578, 'S': 0.0488, 'C': 0.0465, 'R': 0.0524, 'RAND': 0.0444}
+   S-H {'est': -0.009, 'se': 0.0061, 'lo': -0.0216, 'hi': 0.0023} EQUIVALENT
+   C-H {'est': -0.0113, 'se': 0.0068, 'lo': -0.0246, 'hi': 0.0016} EQUIVALENT
+   C-S {'est': -0.0023, 'se': 0.0041, 'lo': -0.0107, 'hi': 0.0054} EQUIVALENT
+   S-R {'est': -0.0036, 'se': 0.0038, 'lo': -0.0111, 'hi': 0.004} EQUIVALENT
+   H-R {'est': 0.0054, 'se': 0.005, 'lo': -0.0041, 'hi': 0.0157} EQUIVALENT
+   S-RAND {'est': 0.0044, 'se': 0.0066, 'lo': -0.0082, 'hi': 0.0174} EQUIVALENT
+SENS test_2022_only captures {'H': 0.0488, 'S': 0.0456, 'C': 0.0501, 'R': 0.0469, 'RAND': 0.0467}
+   S-H {'est': -0.0032, 'se': 0.0055, 'lo': -0.0143, 'hi': 0.0072} EQUIVALENT
+   C-H {'est': 0.0013, 'se': 0.0056, 'lo': -0.0097, 'hi': 0.0116} EQUIVALENT
+   C-S {'est': 0.0045, 'se': 0.0044, 'lo': -0.0043, 'hi': 0.0126} EQUIVALENT
+   S-R {'est': -0.0013, 'se': 0.0037, 'lo': -0.009, 'hi': 0.0059} EQUIVALENT
+   H-R {'est': 0.0019, 'se': 0.0047, 'lo': -0.0075, 'hi': 0.0111} EQUIVALENT
+   S-RAND {'est': -0.0011, 'se': 0.0062, 'lo': -0.0131, 'hi': 0.0106} EQUIVALENT
+SENS excl_interstate_FUNC_SYS1 captures {'H': 0.0514, 'S': 0.0471, 'C': 0.0484, 'R': 0.0496, 'RAND': 0.0451}
+   S-H {'est': -0.0044, 'se': 0.0053, 'lo': -0.0152, 'hi': 0.0055} EQUIVALENT
+   C-H {'est': -0.003, 'se': 0.0054, 'lo': -0.0137, 'hi': 0.0072} EQUIVALENT
+   C-S {'est': 0.0014, 'se': 0.0034, 'lo': -0.0056, 'hi': 0.0078} EQUIVALENT
+   S-R {'est': -0.0026, 'se': 0.0033, 'lo': -0.0094, 'hi': 0.0038} EQUIVALENT
+   H-R {'est': 0.0018, 'se': 0.0042, 'lo': -0.0061, 'hi': 0.01} EQUIVALENT
+   S-RAND {'est': 0.002, 'se': 0.0054, 'lo': -0.0082, 'hi': 0.0125} EQUIVALENT
+SENS excl_repeat_coords captures {'H': 0.0534, 'S': 0.0476, 'C': 0.0484, 'R': 0.05, 'RAND': 0.0458}
+   S-H {'est': -0.0058, 'se': 0.0052, 'lo': -0.0166, 'hi': 0.004} EQUIVALENT
+   C-H {'est': -0.005, 'se': 0.0055, 'lo': -0.0159, 'hi': 0.0052} EQUIVALENT
+   C-S {'est': 0.0008, 'se': 0.0033, 'lo': -0.006, 'hi': 0.007} EQUIVALENT
+   S-R {'est': -0.0024, 'se': 0.0031, 'lo': -0.0087, 'hi': 0.0033} EQUIVALENT
+   H-R {'est': 0.0034, 'se': 0.0041, 'lo': -0.0045, 'hi': 0.0118} EQUIVALENT
+   S-RAND {'est': 0.0018, 'se': 0.0055, 'lo': -0.0082, 'hi': 0.0122} EQUIVALENT
+SENS cells_2km captures {'H': 0.0484, 'S': 0.0507, 'C': 0.0512, 'R': 0.0532, 'RAND': 0.0497}
+   S-H {'est': 0.0023, 'se': 0.0039, 'lo': -0.0054, 'hi': 0.0096} EQUIVALENT
+   C-H {'est': 0.0029, 'se': 0.0039, 'lo': -0.005, 'hi': 0.0102} EQUIVALENT
+   C-S {'est': 0.0005, 'se': 0.003, 'lo': -0.0054, 'hi': 0.0063} EQUIVALENT
+   S-R {'est': -0.0025, 'se': 0.0031, 'lo': -0.0083, 'hi': 0.0036} EQUIVALENT
+   H-R {'est': -0.0048, 'se': 0.0038, 'lo': -0.0125, 'hi': 0.0024} EQUIVALENT
+   S-RAND {'est': 0.001, 'se': 0.007, 'lo': -0.0118, 'hi': 0.0151} EQUIVALENT
+SENS peds_only_DESCRIPTIVE captures {'H': 0.045, 'S': 0.0535, 'C': 0.0512, 'R': 0.0496, 'RAND': 0.0488}
+   S-H {'est': 0.0085, 'se': 0.0079, 'lo': -0.008, 'hi': 0.0229} EQUIVALENT
+   C-H {'est': 0.0062, 'se': 0.0095, 'lo': -0.0127, 'hi': 0.0247} EQUIVALENT
+   C-S {'est': -0.0023, 'se': 0.0078, 'lo': -0.0181, 'hi': 0.0127} EQUIVALENT
+   S-R {'est': 0.0039, 'se': 0.0063, 'lo': -0.0087, 'hi': 0.0161} EQUIVALENT
+   H-R {'est': -0.0047, 'se': 0.0062, 'lo': -0.0166, 'hi': 0.0079} EQUIVALENT
+   S-RAND {'est': 0.0047, 'se': 0.0102, 'lo': -0.0142, 'hi': 0.0255} EQUIVALENT
+SENS state_AL_STRATUM captures {'H': 0.0547, 'S': 0.0591, 'C': 0.0489, 'R': 0.0551, 'RAND': 0.0406}
+   S-H {'est': 0.0044, 'se': 0.0094, 'lo': -0.0143, 'hi': 0.0232} EQUIVALENT
+   C-H {'est': -0.0057, 'se': 0.0117, 'lo': -0.0302, 'hi': 0.0158} INCONCLUSIVE
+   C-S {'est': -0.0101, 'se': 0.0061, 'lo': -0.0221, 'hi': 0.0017} EQUIVALENT
+   S-R {'est': 0.004, 'se': 0.0055, 'lo': -0.0064, 'hi': 0.0151} EQUIVALENT
+   H-R {'est': -0.0004, 'se': 0.0082, 'lo': -0.0162, 'hi': 0.0165} EQUIVALENT
+   S-RAND {'est': 0.0185, 'se': 0.0102, 'lo': -0.0022, 'hi': 0.0384} INCONCLUSIVE
+SENS state_MS_STRATUM captures {'H': 0.048, 'S': 0.0464, 'C': 0.0464, 'R': 0.0418, 'RAND': 0.0531}
+   S-H {'est': -0.0015, 'se': 0.0089, 'lo': -0.0202, 'hi': 0.015} EQUIVALENT
+   C-H {'est': -0.0015, 'se': 0.01, 'lo': -0.0224, 'hi': 0.0167} EQUIVALENT
+   C-S {'est': 0.0, 'se': 0.0054, 'lo': -0.0102, 'hi': 0.0106} EQUIVALENT
+   S-R {'est': 0.0046, 'se': 0.0048, 'lo': -0.005, 'hi': 0.0135} EQUIVALENT
+   H-R {'est': 0.0062, 'se': 0.0082, 'lo': -0.0097, 'hi': 0.0234} EQUIVALENT
+   S-RAND {'est': -0.0067, 'se': 0.0089, 'lo': -0.0245, 'hi': 0.0115} EQUIVALENT
+SENS state_SC_STRATUM captures {'H': 0.0507, 'S': 0.0414, 'C': 0.0434, 'R': 0.0507, 'RAND': 0.0487}
+   S-H {'est': -0.0093, 'se': 0.0108, 'lo': -0.032, 'hi': 0.0106} INCONCLUSIVE
+   C-H {'est': -0.0073, 'se': 0.0115, 'lo': -0.0315, 'hi': 0.0132} INCONCLUSIVE
+   C-S {'est': 0.002, 'se': 0.0064, 'lo': -0.0107, 'hi': 0.0148} EQUIVALENT
+   S-R {'est': -0.0093, 'se': 0.0077, 'lo': -0.0253, 'hi': 0.0055} EQUIVALENT
+   H-R {'est': 0.0, 'se': 0.0075, 'lo': -0.0136, 'hi': 0.0156} EQUIVALENT
+   S-RAND {'est': -0.0073, 'se': 0.0097, 'lo': -0.0261, 'hi': 0.0129} EQUIVALENT
+SENS state_TN_STRATUM captures {'H': 0.0572, 'S': 0.0444, 'C': 0.0511, 'R': 0.049, 'RAND': 0.0598}
+   S-H {'est': -0.0128, 'se': 0.0108, 'lo': -0.0355, 'hi': 0.0071} INCONCLUSIVE
+   C-H {'est': -0.0061, 'se': 0.0092, 'lo': -0.0247, 'hi': 0.0108} EQUIVALENT
+   C-S {'est': 0.0066, 'se': 0.0066, 'lo': -0.0064, 'hi': 0.0194} EQUIVALENT
+   S-R {'est': -0.0046, 'se': 0.0048, 'lo': -0.0142, 'hi': 0.0046} EQUIVALENT
+   H-R {'est': 0.0082, 'se': 0.0091, 'lo': -0.0087, 'hi': 0.027} EQUIVALENT
+   S-RAND {'est': -0.0153, 'se': 0.0111, 'lo': -0.0355, 'hi': 0.0075} INCONCLUSIVE
+SENS NULL_S_permuted_features captures {'H': 0.0534, 'S': 0.0519, 'C': 0.0483, 'R': 0.0497, 'RAND': 0.0455}
+   S-RAND {'est': 0.0064, 'se': 0.008, 'lo': -0.0096, 'hi': 0.0222} EQUIVALENT
+   S-H {'est': -0.0014, 'se': 0.0099, 'lo': -0.021, 'hi': 0.0174} EQUIVALENT
+CALL (primary, S-H systemic vs history): {'branch': 'EQUIVALENT', 'lab_call': 'PIVOT', 'robustness': 'ROBUST', 'failing_core_sensitivities': []}
+CALL (secondary, C-H combined vs history): {'branch': 'EQUIVALENT', 'lab_call': 'PIVOT', 'robustness': 'ROBUST', 'failing_core_sensitivities': []}
+cpu_s 46.8 wall_s 46.5

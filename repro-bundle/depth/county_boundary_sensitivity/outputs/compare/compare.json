@@ -1,0 +1,105 @@
+{
+ "reproduction": {
+  "leaves_frozen": 551,
+  "leaves_rerun": 551,
+  "non_machine_diffs": [],
+  "machine_leaves": [
+   "/cpu_s",
+   "/wall_s"
+  ],
+  "identical": true
+ },
+ "tiger_calls": {
+  "S-H": {
+   "branch": "A_BETTER",
+   "lab_call": "GO",
+   "robustness": "ROBUST",
+   "failing_core_sensitivities": []
+  },
+  "C-H": {
+   "branch": "A_BETTER",
+   "lab_call": "GO",
+   "robustness": "ROBUST",
+   "failing_core_sensitivities": []
+  }
+ },
+ "original_calls": {
+  "S-H": {
+   "branch": "A_BETTER",
+   "lab_call": "GO",
+   "robustness": "ROBUST",
+   "failing_core_sensitivities": []
+  },
+  "C-H": {
+   "branch": "A_BETTER",
+   "lab_call": "GO",
+   "robustness": "ROBUST",
+   "failing_core_sensitivities": []
+  }
+ },
+ "n_numeric_leaves_compared": 543,
+ "n_leaves_changed": 525,
+ "largest_changes": [
+  [
+   "/sensitivities/roadkm_budget_q0.05/captures/ncells_RAND",
+   76
+  ],
+  [
+   "/sensitivities/roadkm_budget_q0.05/captures/ncells_S",
+   69
+  ],
+  [
+   "/sensitivities/roadkm_budget_q0.05/captures/ncells_H",
+   52
+  ],
+  [
+   "/sensitivities/roadkm_budget_q0.05/captures/ncells_C",
+   43
+  ],
+  [
+   "/sensitivities/state_AL_STRATUM/deltas/S-RAND/hi",
+   0.021576051700992915
+  ],
+  [
+   "/sensitivities/state_AL_STRATUM/captures/RAND",
+   0.014599999999999995
+  ],
+  [
+   "/sensitivities/state_AL_STRATUM/deltas/S-RAND/est",
+   0.014349704047352418
+  ],
+  [
+   "/sensitivities/peds_only_DESCRIPTIVE/deltas/S-RAND/hi",
+   0.012882348298050128
+  ],
+  [
+   "/sensitivities/state_MS_STRATUM/deltas/S-RAND/hi",
+   0.012008800250878804
+  ],
+  [
+   "/sensitivities/peds_only_DESCRIPTIVE/captures/RAND",
+   0.010300000000000004
+  ],
+  [
+   "/sensitivities/peds_only_DESCRIPTIVE/deltas/S-RAND/est",
+   0.010057857741010423
+  ],
+  [
+   "/sensitivities/state_SC_STRATUM/deltas/S-RAND/lo",
+   0.009122081725833814
+  ],
+  [
+   "/sensitivities/state_MS_STRATUM/captures/RAND",
+   0.007600000000000003
+  ],
+  [
+   "/sensitivities/state_SC_STRATUM/captures/RAND",
+   0.007299999999999994
+  ],
+  [
+   "/sensitivities/state_SC_STRATUM/deltas/S-RAND/est",
+   0.007295466388744121
+  ]
+ ],
+ "sensitivity_keys_same": true
+}
